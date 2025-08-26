@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body{
+            background-color: #78afc7;
+            font-family: 'Lucida Sans';
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            background-color: #cec590;
+            /* padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 20px 10px rgba(0, 0, 0, 0.1); */
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 12px 15px rgba(52, 17, 77, 0.2);
+            text-align: center;
+            width: 300px;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        .logintxt{
+            color: #4a280f;
+            margin-bottom: 30px;
+            font-size: 27px;
+        }
+        input{
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        button{
+            background-color: #4a280f;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2 class="logintxt">Login</h2>
+        <form action="">
+            <!-- <div>
+                <label for="">Username: </label>
+                <input type="text" name="username" id="" placeholder="username">
+            </div>
+            <div>
+                <label for="">Password: </label>
+                <input type="password" name="password" id="" placeholder="password e.g: 1234">
+            </div> -->
+            <input type="text" name="username" id="" placeholder="username e.g: om">
+            <input type="password" name="password" id="" placeholder="password e.g: 1234">
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    
+</body>
+</html>
